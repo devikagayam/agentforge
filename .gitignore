@@ -1,2 +1,15 @@
 # Environment variables (API keys)
 .env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Poetry
+poetry.lock
+
+# Frontend
+node_modules/
+frontend/dist/
